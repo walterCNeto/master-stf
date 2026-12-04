@@ -1131,3 +1131,9 @@ BrasÃ­lia, 26 de novembro de 2026." ([doc](https://portal.stf.jus.br/processos
 - **[Fonte B — PET 15198]** [30/11/2026] PublicaÃ§Ã£o, DJE — Divulgado em 27/11/2026 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
 - **[Fonte C]** Caso Master: STF mantém prisão de policial federal suspeito de integrar grupo ‘A Turma’ (2026-12-03) — [https://noticias.stf.jus.br/postsnoticias/caso-master-stf-mantem-prisao-de-policial-federal-suspeito-de-integrar-grupo-a-turma/](https://noticias.stf.jus.br/postsnoticias/caso-master-stf-mantem-prisao-de-policial-federal-suspeito-de-integrar-grupo-a-turma/)
 - **[Fonte C]** STF autoriza BRB a retomar parte de repasses de créditos do Banco Master (2026-11-27) — [https://noticias.stf.jus.br/postsnoticias/stf-autoriza-brb-a-retomar-parte-de-repasses-de-creditos-do-banco-master/](https://noticias.stf.jus.br/postsnoticias/stf-autoriza-brb-a-retomar-parte-de-repasses-de-creditos-do-banco-master/)
+
+## 2026-12-04 21:00 UTC
+
+- **[Fonte B — PET 15198]** [04/12/2026] Conclusos Ã  PresidÃªncia — Em cumprimento Ã  decisÃ£o proferida na PET 16704, em 29/10/2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
+- **[Fonte B — PET 15198]** [04/12/2026] PetiÃ§Ã£o — ManifestaÃ§Ã£o - PetiÃ§Ã£o: 152558 Data: 04/12/2026, Ã s 14:23:46 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
+- **[Fonte B — PET 15198]** [03/12/2026] Conclusos Ã  PresidÃªncia — Em cumprimento Ã  decisÃ£o proferida na PET 16704, em 29/10/2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)

@@ -1137,3 +1137,27 @@ BrasÃ­lia, 26 de novembro de 2026." ([doc](https://portal.stf.jus.br/processos
 - **[Fonte B — PET 15198]** [04/12/2026] Conclusos Ã  PresidÃªncia — Em cumprimento Ã  decisÃ£o proferida na PET 16704, em 29/10/2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
 - **[Fonte B — PET 15198]** [04/12/2026] PetiÃ§Ã£o — ManifestaÃ§Ã£o - PetiÃ§Ã£o: 152558 Data: 04/12/2026, Ã s 14:23:46 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
 - **[Fonte B — PET 15198]** [03/12/2026] Conclusos Ã  PresidÃªncia — Em cumprimento Ã  decisÃ£o proferida na PET 16704, em 29/10/2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
+
+## 2026-12-11 21:00 UTC
+
+- **[Fonte B — PET 15198]** [10/12/2026] Conclusos Ã  PresidÃªncia — Em cumprimento Ã  decisÃ£o proferida na PET 16704, em 29/10/2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
+- **[Fonte B — PET 15198]** [10/12/2026] PetiÃ§Ã£o — PROCURADOR-GERAL DA REPÃBLICA - PetiÃ§Ã£o: 155047 - Data: 10/12/2026, Ã s 17:41:47, via Web Service MNI 2.2.2. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
+- **[Fonte B — PET 16704]** [11/12/2026] CertidÃ£o — Certifico a elaboraÃ§Ã£o de 1 ofÃ­cio eletrÃ´nico. DecisÃ£o de 10.12.2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
+- **[Fonte B — PET 16704]** [11/12/2026] Vista Ã  PGR para fins de intimaÃ§Ã£o ([doc](https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393000282&ext=.pdf)) — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
+- **[Fonte B — PET 16704]** [11/12/2026] Determinada a diligÃªncia — "(...) Assim, ante o iminente tÃ©rmino do prazo de 90 (noventa) dias
+anteriormente fixado, impÃµe-se a reavaliaÃ§Ã£o, Ã  luz das circunstÃ¢ncias
+supervenientes, das razÃµes que ensejaram a remessa provisÃ³ria dos autos.
+A progressiva autonomizaÃ§Ã£o dos procedimentos afetos Ã s questÃµes
+institucionais evidencia que nÃ£o mais subsistem os fundamentos que
+justificaram o exercÃ­cio excepcional e transitÃ³rio da competÃªncia
+funcional desta PresidÃªncia sobre a investigaÃ§Ã£o principal, impondo-se,
+por conseguinte, o restabelecimento da relatoria originÃ¡ria.
+Restituam-se os autos da PET 15.556/DF e os respectivos incidentes
+ao eminente Ministro AndrÃ© MendonÃ§a, Relator originÃ¡rio, para regular
+prosseguimento, sem prejuÃ­zo de ulteriores deliberaÃ§Ãµes do Tribunal
+Pleno.
+Comunique-se ao eminente Ministro AndrÃ© MendonÃ§a.
+DÃª-se ciÃªncia Ã  Procuradoria-Geral da RepÃºblica. Publique-se.
+BrasÃ­lia, 10 de dezembro de 2026." ([doc](https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393000282&ext=.pdf)) — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
+- **[Fonte C]** Presidência do STF encerra atuação excepcional no caso Master e devolve autos ao relator (2026-12-11) — [https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encerra-atuacao-excepcional-no-caso-master-e-devolve-autos-ao-relator/](https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encerra-atuacao-excepcional-no-caso-master-e-devolve-autos-ao-relator/)
+- **[Fonte C]** STF mantém prisão preventiva do pai de Daniel Vorcaro, investigado no caso Master (2026-12-09) — [https://noticias.stf.jus.br/postsnoticias/stf-mantem-prisao-preventiva-do-pai-de-daniel-vorcaro-investigado-no-caso-master/](https://noticias.stf.jus.br/postsnoticias/stf-mantem-prisao-preventiva-do-pai-de-daniel-vorcaro-investigado-no-caso-master/)

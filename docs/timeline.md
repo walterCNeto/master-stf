@@ -1161,3 +1161,7 @@ DÃª-se ciÃªncia Ã  Procuradoria-Geral da RepÃºblica. Publique-se.
 BrasÃ­lia, 10 de dezembro de 2026." ([doc](https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393000282&ext=.pdf)) — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
 - **[Fonte C]** Presidência do STF encerra atuação excepcional no caso Master e devolve autos ao relator (2026-12-11) — [https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encerra-atuacao-excepcional-no-caso-master-e-devolve-autos-ao-relator/](https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encerra-atuacao-excepcional-no-caso-master-e-devolve-autos-ao-relator/)
 - **[Fonte C]** STF mantém prisão preventiva do pai de Daniel Vorcaro, investigado no caso Master (2026-12-09) — [https://noticias.stf.jus.br/postsnoticias/stf-mantem-prisao-preventiva-do-pai-de-daniel-vorcaro-investigado-no-caso-master/](https://noticias.stf.jus.br/postsnoticias/stf-mantem-prisao-preventiva-do-pai-de-daniel-vorcaro-investigado-no-caso-master/)
+
+## 2026-12-14 12:00 UTC
+
+- **[Fonte B — PET 16704]** [14/12/2026] PublicaÃ§Ã£o, DJE — Divulgado em 11/12/2026 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)

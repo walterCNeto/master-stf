@@ -1165,3 +1165,8 @@ BrasÃ­lia, 10 de dezembro de 2026." ([doc](https://portal.stf.jus.br/processos
 ## 2026-12-14 12:00 UTC
 
 - **[Fonte B — PET 16704]** [14/12/2026] PublicaÃ§Ã£o, DJE — Divulgado em 11/12/2026 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
+
+## 2026-12-16 12:00 UTC
+
+- **[Fonte B — PET 15198]** [15/12/2026] Conclusos ao(Ã ) Relator(a) — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
+- **[Fonte B — PET 15198]** [15/12/2026] PetiÃ§Ã£o — PROCURADOR-GERAL DA REPÃBLICA - PetiÃ§Ã£o: 157268 - Data: 15/12/2026, Ã s 18:02:18, via Web Service MNI 2.2.2. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)

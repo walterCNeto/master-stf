@@ -1099,6 +1099,10 @@
     "first_seen": "2026-09-16T00:41:07.690465+00:00",
     "source": "fonte_b"
   },
+  "607861fa9a108e80776072e1274db6584961f4cfa144b67c0ecb147c708d6b7b": {
+    "first_seen": "2026-12-17T12:00:23.661457+00:00",
+    "source": "fonte_b"
+  },
   "615955af3744e00ffc6535a225cc0b5b3434b3fc40328b836b3c5944fa713a19": {
     "first_seen": "2026-09-16T00:42:17.682856+00:00",
     "source": "fonte_c"
@@ -2239,6 +2243,10 @@
     "first_seen": "2026-09-16T00:39:02.328165+00:00",
     "source": "fonte_b"
   },
+  "ca2261269ddcee3fb97237406fdfdc4c962a4d53d85cdc75ec8cdc821ab50b46": {
+    "first_seen": "2026-12-17T12:00:24.012699+00:00",
+    "source": "fonte_c"
+  },
   "ca281616745ccb9a2a4fe84d781fe0a0e82afd5fc152296c396399d687d0e41d": {
     "first_seen": "2026-09-16T00:40:41.350025+00:00",
     "source": "fonte_b"
@@ -2349,6 +2357,10 @@
   },
   "d15032e53d54867125ef28f27ac278aebb90c2034a6eb5d9dd31624014cb186a": {
     "first_seen": "2026-09-16T00:39:08.487548+00:00",
+    "source": "fonte_b"
+  },
+  "d20da07a70edef9b2eaf4e15654dc2f6bbd03c7a904bd9000c683c4ef39eedcf": {
+    "first_seen": "2026-12-17T12:00:23.315247+00:00",
     "source": "fonte_b"
   },
   "d3220271a9785a23f01ad0181244e2d7304f148f327c19647f6c805d0270f89e": {

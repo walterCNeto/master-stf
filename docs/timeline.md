@@ -1187,3 +1187,7 @@ BrasÃ­lia, 10 de dezembro de 2026." ([doc](https://portal.stf.jus.br/processos
 - **[Fonte B — PET 15198]** [18/12/2026] PetiÃ§Ã£o — ManifestaÃ§Ã£o - PetiÃ§Ã£o: 158927 Data: 18/12/2026, Ã s 11:07:46 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
 - **[Fonte B — PET 15198]** [18/12/2026] PetiÃ§Ã£o — ManifestaÃ§Ã£o - PetiÃ§Ã£o: 158911 Data: 18/12/2026, Ã s 10:49:24 — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7473336)
 - **[Fonte B — PET 16704]** [17/12/2026] Expedido(a) — ComunicaÃ§Ã£o decisÃ£o_Presidente — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
+
+## 2026-12-28 16:00 UTC
+
+- **[Fonte B — PET 16704]** [22/12/2026] Intimado eletronicamente — PROCURADOR-GERAL DA REPÃBLICA. IntimaÃ§Ã£o relativa ao DJe publicado em 14/12/2026. — [https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920)
